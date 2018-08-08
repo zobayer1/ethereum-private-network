@@ -1,0 +1,6 @@
+=============== May 8, 2018 (+06) ===============
+13:01:28.209754 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+13:01:28.267720 db@open opening
+13:01:28.268084 version@stat F·[] S·0B[] Sc·[]
+13:01:28.309715 db@janitor F·2 G·0
+13:01:28.309740 db@open done T·42.004944ms

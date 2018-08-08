@@ -1,0 +1,36 @@
+=============== May 8, 2018 (+06) ===============
+13:00:28.528837 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+13:00:28.586716 db@open opening
+13:00:28.587228 version@stat F·[] S·0B[] Sc·[]
+13:00:28.628661 db@janitor F·2 G·0
+13:00:28.628694 db@open done T·41.951203ms
+=============== May 8, 2018 (+06) ===============
+13:05:11.874193 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+13:05:11.874323 version@stat F·[] S·0B[] Sc·[]
+13:05:11.874331 db@open opening
+13:05:11.874405 journal@recovery F·1
+13:05:11.876051 journal@recovery recovering @1
+13:05:11.917803 memdb@flush created L0@2 N·18 S·1KiB "4_+..̷F,v6":"\xea\a\xd3..\xa9\xacy,v9"
+13:05:11.919757 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+13:05:11.976606 db@janitor F·3 G·0
+13:05:11.976631 db@open done T·102.282642ms
+14:39:42.756093 db@close closing
+14:39:42.756141 db@close done T·47.45µs
+=============== May 8, 2018 (+06) ===============
+19:23:41.041373 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:23:41.041514 version@stat F·[1] S·1KiB[1KiB] Sc·[0.25]
+19:23:41.041524 db@open opening
+19:23:41.041558 journal@recovery F·1
+19:23:41.043774 journal@recovery recovering @3
+19:23:41.146959 memdb@flush created L0@5 N·3416 S·173KiB "Blo..ion,v20":"r\x00\x00..G\xe8~,v3431"
+19:23:41.148839 version@stat F·[2] S·174KiB[174KiB] Sc·[0.50]
+19:23:41.205848 db@janitor F·4 G·0
+19:23:41.205873 db@open done T·164.341023ms
+19:23:41.207434 table@compaction L0·2 -> L1·0 S·174KiB Q·3438
+19:23:41.256120 table@build created L1@8 N·2300 S·129KiB "4_+..̷F,v6":"\xea\a\xd3..\xa9\xacy,v9"
+19:23:41.256186 version@stat F·[0 1] S·129KiB[0B 129KiB] Sc·[0.00 0.00]
+19:23:41.306310 table@compaction committed F-1 S-45KiB Ke·0 D·1134 T·98.806328ms
+19:23:41.306488 table@remove removed @5
+19:23:41.306600 table@remove removed @2
+19:39:06.351451 db@close closing
+19:39:06.351554 db@close done T·101.077µs

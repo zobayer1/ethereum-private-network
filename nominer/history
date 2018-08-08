@@ -1,0 +1,18 @@
+account new
+eth.accounts
+eth.getBalance(eth.accounts[0])
+eth.getBlock(3000)
+eth.syncing
+eth.blocknumber
+eth.blocknum
+eth.blockNumber
+eth.accounts
+eth.coinbase
+account.unlock(eth.coinbase, "nominer")
+accounts.unlock(eth.coinbase, "nominer")
+eth.getBalance(eth.coinbase)
+eth.blockNumber
+eth.syncing
+net.lostening
+net.listening
+net.peercount

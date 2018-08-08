@@ -1,0 +1,20 @@
+=============== May 8, 2018 (+06) ===============
+13:03:35.448168 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+13:03:35.496719 db@open opening
+13:03:35.497895 version@stat F·[] S·0B[] Sc·[]
+13:03:35.538680 db@janitor F·2 G·0
+13:03:35.538709 db@open done T·41.966456ms
+14:39:38.768354 db@close closing
+14:39:38.768459 db@close done T·100.983µs
+=============== May 8, 2018 (+06) ===============
+19:23:49.582736 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+19:23:49.583103 version@stat F·[] S·0B[] Sc·[]
+19:23:49.583133 db@open opening
+19:23:49.583242 journal@recovery F·1
+19:23:49.588208 journal@recovery recovering @1
+19:23:49.721464 memdb@flush created L0@2 N·41635 S·290KiB "n:K..ver,v41614":"version,v1"
+19:23:49.722530 version@stat F·[1] S·290KiB[290KiB] Sc·[0.25]
+19:23:49.780882 db@janitor F·3 G·0
+19:23:49.780906 db@open done T·197.757956ms
+20:20:10.146793 db@close closing
+20:20:10.146917 db@close done T·118.602µs
